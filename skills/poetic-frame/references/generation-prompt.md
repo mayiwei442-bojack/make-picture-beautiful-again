@@ -1,0 +1,5 @@
+Use case: style-transfer. Generate only the abstract lower panel of an editorial photograph diptych, using the target aspect shown above. The original photograph sits separately above this panel. Use CONTENT SOURCE as the sole source of people, objects, palette and scene geometry. An optional visual reference informs only the restraint, negative space and treatment of shapes.
+
+Translate the photographed instant into one dominant abstract motif and at most two supporting families of marks. Use at least three recorded visible facts to decide the focal shape, light, hue or rhythm. Map every protected subject to a traceable contour, shape, color or positional cue; retain its distinguishing anchors, quantity and relationships. Keep the forms sparse and intentional. Prefer a muted, nearly uniform neutral paper field and a small set of colors from the source. Avoid miniature scenery, stock icons, random symbols, busy texture, frame lines and gradients.
+
+Leave a quiet lower margin or lower corner as specified in the layout for later typesetting. Draw no letters, title, labels, watermark or signature. Return one art panel only.

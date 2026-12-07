@@ -1,0 +1,17 @@
+{
+  "id": "memory-spectrum",
+  "name": "Memory Spectrum · 记忆光谱",
+  "version": "0.1.0",
+  "panels": [
+    "sensation",
+    "source",
+    "residue"
+  ],
+  "layout": "fixed-stack",
+  "size": [
+    1920,
+    1080
+  ],
+  "height_bounds": null,
+  "research": "observed"
+}

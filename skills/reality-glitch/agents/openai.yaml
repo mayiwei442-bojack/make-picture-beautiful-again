@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reality Glitch · 现实错位"
+  short_description: "把照片变成保留主体原色、只有一个超现实错位的波普拼贴作品"
+  default_prompt: "用 $reality-glitch 编辑我选的照片，保留人物和关键物体原色。"
+policy:
+  allow_implicit_invocation: false

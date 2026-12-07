@@ -1,0 +1,2 @@
+# Preserve the uploaded specification bytes across Git checkouts.
+/docs/SPEC.md -text -whitespace

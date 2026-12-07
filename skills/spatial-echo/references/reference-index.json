@@ -1,0 +1,657 @@
+{
+  "skill_id": "spatial-echo",
+  "version": "1.0.0",
+  "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+  "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+  "license_notice": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/LICENSE",
+  "library_scope": "local-visual-reference",
+  "assets": [
+    {
+      "asset_id": "showcase-bloom-veil",
+      "local_path": "assets/references/originals/showcase/bloom-veil.png",
+      "sha256": "9e2e631deafc3c45d943468c7099e83f1a8f792a5099c043529d2128e5703de6",
+      "size": [
+        1122,
+        1402
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "bloom-veil"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/bloom-veil.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/bloom-veil.png"
+      }
+    },
+    {
+      "asset_id": "showcase-city-below",
+      "local_path": "assets/references/originals/showcase/city-below.png",
+      "sha256": "d2693b2842892bd6ccb2e951cc4cef0928702d128d991d41c01336463f5af5df",
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "city-below"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/city-below.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/city-below.png"
+      }
+    },
+    {
+      "asset_id": "showcase-cross-current",
+      "local_path": "assets/references/originals/showcase/cross-current.png",
+      "sha256": "20e33fd01638512f7f0de46e739265c5b6c10d0d1e4d7ba1cab5df45394591b9",
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "cross-current"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/cross-current.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/cross-current.png"
+      }
+    },
+    {
+      "asset_id": "showcase-harbour-silhouette",
+      "local_path": "assets/references/originals/showcase/harbour-silhouette.png",
+      "sha256": "bb13e8a33d6f4231f1e460ba627d508679eb778755ca42b56f2d065654e83b13",
+      "size": [
+        1122,
+        1402
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "harbour-silhouette"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/harbour-silhouette.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/harbour-silhouette.png"
+      }
+    },
+    {
+      "asset_id": "showcase-night-castle",
+      "local_path": "assets/references/originals/showcase/night-castle.png",
+      "sha256": "626d90b8f5d45f2816aa143041e7562c9083460c9113a0edcbfa689537a7b057",
+      "size": [
+        946,
+        1663
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "night-castle"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/night-castle.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/night-castle.png"
+      }
+    },
+    {
+      "asset_id": "showcase-quiet-crossings",
+      "local_path": "assets/references/originals/showcase/quiet-crossings.png",
+      "sha256": "d09f0ea13d33f90fc436e8d8e9c5be5751b26060440a3130cfd5e3b1f27bbad5",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "quiet-crossings"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/quiet-crossings.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/quiet-crossings.png"
+      }
+    },
+    {
+      "asset_id": "showcase-rocky-coast",
+      "local_path": "assets/references/originals/showcase/rocky-coast.png",
+      "sha256": "7fec918db471362ddfb65831d1f93fe56665c23c86890a8d240967b1f26245e2",
+      "size": [
+        1086,
+        1448
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "rocky-coast"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/rocky-coast.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/rocky-coast.png"
+      }
+    },
+    {
+      "asset_id": "showcase-sky-balloon",
+      "local_path": "assets/references/originals/showcase/sky-balloon.png",
+      "sha256": "fc4c1d7f6f459fb06e30240c78887067e56dfd181cbdf08f22d472c1f93ba3d7",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "sky-balloon"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/sky-balloon.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/sky-balloon.png"
+      }
+    },
+    {
+      "asset_id": "showcase-winter-tower",
+      "local_path": "assets/references/originals/showcase/winter-tower.png",
+      "sha256": "46a99ac157f56a82b50fb6c88fc81a9f8bbc6b3e450a28845a472169a85edb7e",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "winter-tower"
+      ],
+      "visual_grammar": "Source photo above a sparse enamel-toned spatial abstraction; see reference-study.md for the scene analysis.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "showcase/winter-tower.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/showcase/winter-tower.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-001",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-001.png",
+      "sha256": "c141ab6dd8b152157db1e2fead19d2c5e9e23c6a678c00d756e28f2cd82ee72e",
+      "size": [
+        1086,
+        1448
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "rocky-coast"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-001.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-001.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-002",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-002.png",
+      "sha256": "b48911e954db7dbcfb4d55f0c8b24db3d9defb347dd236456d44870fe742c2f2",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "winter-tower"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-002.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-002.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-003",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-003.png",
+      "sha256": "af4ab13c32f3a8e600dcdc0135ffbb5f10c183da14954a1112533dd93cca4228",
+      "size": [
+        1122,
+        1402
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "ship-reflection"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-003.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-003.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-004",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-004.png",
+      "sha256": "21b65d7c2c6dc7092ce9a7ff7a120343f10816c3ba83a306fb7683d1fea37cba",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "snow-church"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-004.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-004.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-005",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-005.png",
+      "sha256": "5f8415dddc32def6b43b0dc756ce4d4ca47fa99e80db0e466b12d3b61cfa49cb",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "sky-balloon"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-005.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-005.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-006",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-006.png",
+      "sha256": "e188c804786f56286af72660b9759410b5447b8ba407dbf6b92a5773ac4a1cc5",
+      "size": [
+        946,
+        1663
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "night-castle"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-006.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-006.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-007",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-007.png",
+      "sha256": "4c67c9117abecd44cb11772e384eca3bef417ef1266d5410faa1c3411452b431",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "quiet-crossings"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-007.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-007.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-008",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-008.png",
+      "sha256": "37479022269f897d7edaaf88f077cd75e492ac0cdf0e490b304fefd46da87f25",
+      "size": [
+        1122,
+        1402
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "bloom-veil"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-008.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-008.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-009",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-009.png",
+      "sha256": "c44de23155e0ab01a8598949d66229ee94e9caaf6047ea29d40be91d15059d96",
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "cross-current"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-009.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-009.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-010",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-010.png",
+      "sha256": "32efd4169efd2034d0c14914b5cd7d6f5ee7b7818cd7fdfe78a6bf9c8a34f36d",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "bridge-and-bird"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-010.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-010.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-011",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-011.png",
+      "sha256": "51126127dcf0255c549f07fe46a7a88e9905fb3c262454f5231fac7c60c85eca",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "city-horizon"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-011.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-011.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-012",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-012.png",
+      "sha256": "32788ebec739d600e4316856211b3d98b239050220411c4d3c6e257cadb39301",
+      "size": [
+        1122,
+        1402
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "city-color-planes"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-012.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-012.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-013",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-013.png",
+      "sha256": "0ad787b96936aa26a0b0c7e01e0475d674809c0fec5c1d75a6d3537c176d34ba",
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "city-curved-horizon"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-013.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-013.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-014",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-014.png",
+      "sha256": "8803a24a29a3e79b34a2999b6126b055e84398febcff100b6c79b799b8554410",
+      "size": [
+        852,
+        1847
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "clear-cable-cars"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-014.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-014.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-015",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-015.png",
+      "sha256": "547ff1123dd03b3d049d385c0efb331da37453b9891ca4d4c92fe59782c27643",
+      "size": [
+        971,
+        1619
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "foggy-cable-cars"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-015.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-015.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-016",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-016.png",
+      "sha256": "694616d93252e169d1b26baafdbc55d93be0e7780163e6662978b22dc005b07a",
+      "size": [
+        836,
+        1881
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "snow-street-recession"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-016.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-016.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-017",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-017.png",
+      "sha256": "e878e6b770fced042b03f5ac9b7ee0da007172220b9bc06010c8c961da316f1a",
+      "size": [
+        1024,
+        1536
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "snow-field-distance"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-017.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-017.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-018",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-018.png",
+      "sha256": "e7e7e96cf9bb373e91f035f347b9035e45cea136016f2dbb9266616b602a9b09",
+      "size": [
+        997,
+        1577
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "yellow-wall"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-018.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-018.png"
+      }
+    },
+    {
+      "asset_id": "memory-reference-019",
+      "local_path": "assets/references/originals/travel-photo-abstraction/assets/style-references/memory-reference-019.png",
+      "sha256": "67ff7c758f31730c987b929068cc72ab51b76f89013f535299c51f441198ce94",
+      "size": [
+        1003,
+        1568
+      ],
+      "role": "style_reference",
+      "kind": "structure-reference",
+      "tags": [
+        "diptych",
+        "spatial-score",
+        "snow-street-vanishing-point"
+      ],
+      "visual_grammar": "Relational framing, repeated marks and spatial depth; see reference-study.md for this numbered entry.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/travel-photo-abstraction",
+        "commit": "96e387635edf05bc7e798428a5db11dbf48f46c1",
+        "path": "travel-photo-abstraction/assets/style-references/memory-reference-019.png",
+        "url": "https://github.com/mayiwei442-bojack/travel-photo-abstraction/blob/96e387635edf05bc7e798428a5db11dbf48f46c1/travel-photo-abstraction/assets/style-references/memory-reference-019.png"
+      }
+    }
+  ],
+  "notes": [
+    "Showcase and style-reference paths are retained in their original groups, including overlaps."
+  ]
+}

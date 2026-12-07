@@ -1,0 +1,928 @@
+{
+  "skill_id": "memory-spectrum",
+  "version": "1.0.0",
+  "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+  "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+  "license_notice": null,
+  "library_scope": "local-visual-reference",
+  "assets": [
+    {
+      "asset_id": "v1-threefold-01-buddha",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-01-buddha.JPG",
+      "sha256": "10a8bf4bc6f291236ac0fb2bdbdc567a0cbf7f29ed6deed24d774862345aceef",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-01-buddha"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-01-buddha.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-01-buddha.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-01-buddha.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-01-buddha.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-02-water",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-02-water.JPG",
+      "sha256": "17b368079a41e1bba0e20d2d2a60a7c0af79c725b7242664239cc7d901eb5a6b",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-02-water"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-02-water.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-02-water.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-02-water.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-02-water.JPG"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "cfcab443a5b81d28dffe5c29bc3f445ca2d612d8",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/cfcab443a5b81d28dffe5c29bc3f445ca2d612d8/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/02-water-triptych.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-03-butterfly",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-03-butterfly.JPG",
+      "sha256": "92f2a85fa06b7bdc58c8dfd8bb701cc48a0f5a657f39edd4efac9ee94169f83a",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-03-butterfly"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-03-butterfly.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-03-butterfly.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-03-butterfly.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-03-butterfly.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-04-pampas",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-04-pampas.JPG",
+      "sha256": "ac67a04bf6a5e11bd9a7de3fc4ace211b61626e5c6bfdc7d58afa2652fe21439",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-04-pampas"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-04-pampas.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-04-pampas.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-04-pampas.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-04-pampas.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-05-street",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-05-street.JPG",
+      "sha256": "330b43ec17c9ccf4b3cdf9a9855b547ab2b396ac84ad59089dbec4f81caab5a3",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-05-street"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-05-street.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-05-street.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-05-street.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-05-street.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-06-pagoda",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-06-pagoda.JPG",
+      "sha256": "4dbe033c1495cd1ba33793a5f8b0e8050ea0cf2b3c40d36b1e574a565332c43a",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-06-pagoda"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-06-pagoda.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-06-pagoda.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-06-pagoda.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-06-pagoda.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-07-leaves",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-07-leaves.JPG",
+      "sha256": "0c56b60db067c7d3f5604107882b1fc711e0618ca748223ff5fd7b40afeb0cd0",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-07-leaves"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-07-leaves.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-07-leaves.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-07-leaves.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-07-leaves.JPG"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "cfcab443a5b81d28dffe5c29bc3f445ca2d612d8",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/cfcab443a5b81d28dffe5c29bc3f445ca2d612d8/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/07-leaves-triptych.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-08-bamboo",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-08-bamboo.JPG",
+      "sha256": "4b836401c02a1781d7549ccad4e1f86eb48f4658b9a0f3bcaeac4bee324ded5a",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-08-bamboo"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-08-bamboo.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-08-bamboo.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-08-bamboo.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-08-bamboo.JPG"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "cfcab443a5b81d28dffe5c29bc3f445ca2d612d8",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/cfcab443a5b81d28dffe5c29bc3f445ca2d612d8/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/08-bamboo-triptych.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-09-tulips",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-09-tulips.JPG",
+      "sha256": "c3f7b55e7768ef78908e5a93a25b053689ac237b113b8c8778d4e209f9240e28",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-09-tulips"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-09-tulips.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-09-tulips.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-09-tulips.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-09-tulips.JPG"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "cfcab443a5b81d28dffe5c29bc3f445ca2d612d8",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/cfcab443a5b81d28dffe5c29bc3f445ca2d612d8/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/09-tulips-triptych.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v1-threefold-10-cats",
+      "local_path": "assets/references/originals/versions/v1/assets/examples/threefold-10-cats.JPG",
+      "sha256": "952fc2f85e6d6c70a2cc4d6edfb2615703b19bc30802d7d6a5d2d71c07af92f8",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v1",
+        "threefold-10-cats"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v1/assets/examples/threefold-10-cats.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v1/assets/examples/threefold-10-cats.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "01c3ed19e5be3983fe8312ac32073a65f2d20fcb",
+          "path": "threefold-10-cats.JPG",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/01c3ed19e5be3983fe8312ac32073a65f2d20fcb/threefold-10-cats.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-01-city-threefold-memory",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/01-city-threefold-memory.jpg",
+      "sha256": "a8c7bfb819033a6bbfba7b68edf80f81f82307e364b178d1269974e01cded332",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "01-city-threefold-memory"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/01-city-threefold-memory.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/01-city-threefold-memory.jpg"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/01-city-threefold-memory.jpg"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/01-city-threefold-memory.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-05-red-chair-room-threefold-memory",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/05-red-chair-room-threefold-memory.jpg",
+      "sha256": "d34c0cc8b9609ba5aa20d56d666764d433428cb22a478d3365c5b56b489217c3",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "05-red-chair-room-threefold-memory"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/05-red-chair-room-threefold-memory.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/05-red-chair-room-threefold-memory.jpg"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/05-red-chair-room-threefold-memory.jpg"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/05-red-chair-room-threefold-memory.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-starryear-threefold-memory-cherry-blossom",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/Starryear-Threefold-Memory-Cherry-Blossom.png",
+      "sha256": "9ac6ccc58acdd2ab42797a1135ffc83f6616293091c6601ec88c03f1c6e25ab2",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "starryear-threefold-memory-cherry-blossom"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/Starryear-Threefold-Memory-Cherry-Blossom.png",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/Starryear-Threefold-Memory-Cherry-Blossom.png"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/Starryear-Threefold-Memory-Cherry-Blossom.png"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/Starryear-Threefold-Memory-Cherry-Blossom.png"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-starryear-threefold-memory-flower",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/starryear-threefold-memory-flower.png",
+      "sha256": "3cff44a2f384f6d75ccdec5933c67f568542b4ede80a18fdf8d80c708e7ef042",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "starryear-threefold-memory-flower"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/starryear-threefold-memory-flower.png",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/starryear-threefold-memory-flower.png"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/starryear-threefold-memory-flower.png"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/starryear-threefold-memory-flower.png"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-starryear-threefold-memory-flowers",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/Starryear-Threefold-Memory-Flowers.png",
+      "sha256": "8b0e83d92acf3a5c5ae54b453291292224205425edee8d4c06047c143c733356",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "starryear-threefold-memory-flowers"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/Starryear-Threefold-Memory-Flowers.png",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/Starryear-Threefold-Memory-Flowers.png"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/Starryear-Threefold-Memory-Flowers.png"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/Starryear-Threefold-Memory-Flowers.png"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-starryear-threefold-memory-tulips-001",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/Starryear-Threefold-Memory-Tulips-001.png",
+      "sha256": "ba77245cdcd263455a01e874c998d78484c796491736a51f8173627e8c2b7ce1",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "starryear-threefold-memory-tulips-001"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/Starryear-Threefold-Memory-Tulips-001.png",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/Starryear-Threefold-Memory-Tulips-001.png"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/Starryear-Threefold-Memory-Tulips-001.png"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/Starryear-Threefold-Memory-Tulips-001.png"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-threefold-memory-cage",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/threefold-memory-cage.JPG",
+      "sha256": "00db865210e2c18f092468c9f3e06d8ab76ea891a3ac36682344b2127f14d8c7",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "threefold-memory-cage"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/threefold-memory-cage.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/threefold-memory-cage.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/threefold-memory-cage.JPG"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/threefold-memory-cage.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "v2-threefold-memory-palms",
+      "local_path": "assets/references/originals/versions/v2/assets/examples/threefold-memory-palms.JPG",
+      "sha256": "99520f5f792b0af6f909be1957ff0020b9e1bc0667542f7844c5454dafeeb165",
+      "size": [
+        1920,
+        3240
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "triptych",
+        "v2",
+        "threefold-memory-palms"
+      ],
+      "visual_grammar": "Sensory interpretation, source photo and relational afterimage.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "versions/v2/assets/examples/threefold-memory-palms.JPG",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/versions/v2/assets/examples/threefold-memory-palms.JPG"
+      },
+      "alternate_sources": [
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v2.2.1.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/threefold-memory-palms.JPG"
+        },
+        {
+          "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+          "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+          "path": "Starryear-Threefold-Memory-Skill.zip",
+          "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/Starryear-Threefold-Memory-Skill.zip",
+          "archive_member": "starryear-threefold-memory/assets/examples/threefold-memory-palms.JPG"
+        }
+      ]
+    },
+    {
+      "asset_id": "package-v1-0-0-01-buddha-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/01-buddha-triptych.JPG",
+      "sha256": "5521342dabab7dcfaec4d71e9deae42678fa8f801e13c60a3c1613c5bc795aa4",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "01-buddha-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/01-buddha-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-02-water-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/02-water-triptych.JPG",
+      "sha256": "1be16fd0b7652f7f1ce82cf0efa84571297e04593018662559ff8507c251f4f4",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "02-water-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/02-water-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-03-butterfly-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/03-butterfly-triptych.JPG",
+      "sha256": "893c258f92d5b4a2fde19589e4089bd0ecd7952a0511385ab9093fda4272e35f",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "03-butterfly-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/03-butterfly-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-04-pampas-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/04-pampas-triptych.JPG",
+      "sha256": "dbe13c835fe2a31f01ab3be17c411c44de63012fb92025ba2a21826b12e777a4",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "04-pampas-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/04-pampas-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-05-street-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/05-street-triptych.JPG",
+      "sha256": "c2d9dbaea1b66d249898e2c57cb670eee58a82773ee2a58c05adf11db0ed0be7",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "05-street-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/05-street-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-06-pagoda-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/06-pagoda-triptych.JPG",
+      "sha256": "274f30350dcb1d0f2b4547f48fd0e2b409d505c393e2d7a53a5ccce864644185",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "06-pagoda-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/06-pagoda-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-07-leaves-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/07-leaves-triptych.JPG",
+      "sha256": "28b886829baa371932de1d95ce5e7d5cdc63a354cda18b65854f5637bacd4295",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "07-leaves-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/07-leaves-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-08-bamboo-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/08-bamboo-triptych.JPG",
+      "sha256": "36ae2dfe1036aff73570068d6e4c747f5f60c09d019ffe9869a77136271b9dcc",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "08-bamboo-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/08-bamboo-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-09-tulips-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/09-tulips-triptych.JPG",
+      "sha256": "2a73dfcacc5529444c52fc372c21e3ef61047d347819e733cce12a04201e4ca6",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "09-tulips-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/09-tulips-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v1-0-0-10-cats-triptych",
+      "local_path": "assets/references/originals/packages/v1.0.0/10-cats-triptych.JPG",
+      "sha256": "ab8641a81ae6eff3b634ed54be30c42379a524912f017a1ed87007187de33520",
+      "size": [
+        960,
+        1620
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v1-0-0",
+        "10-cats-triptych"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "0330650229c8248d9a38a694ea1027df80dccd49",
+        "path": "downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/0330650229c8248d9a38a694ea1027df80dccd49/downloads/Starryear-Threefold-Memory-v1.0.0.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/10-cats-triptych.JPG"
+      }
+    },
+    {
+      "asset_id": "package-v2-2-0-pagoda-threefold-reference",
+      "local_path": "assets/references/originals/packages/v2.2.0/pagoda-threefold-reference.png",
+      "sha256": "1619e92f5603a39861691c3953c73cb33150fa5b847045471cd00524bb7e1906",
+      "size": [
+        976,
+        1652
+      ],
+      "role": "style_reference",
+      "kind": "packaged-example",
+      "tags": [
+        "triptych",
+        "v2-2-0",
+        "pagoda-threefold-reference"
+      ],
+      "visual_grammar": "Original example file from the historical skill installation archive.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory",
+        "commit": "cfcab443a5b81d28dffe5c29bc3f445ca2d612d8",
+        "path": "Starryear-Threefold-Memory-Skill.zip",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Threefold-Memory/blob/cfcab443a5b81d28dffe5c29bc3f445ca2d612d8/Starryear-Threefold-Memory-Skill.zip",
+        "archive_member": "starryear-threefold-memory/assets/examples/pagoda-threefold-reference.png"
+      }
+    }
+  ],
+  "notes": [
+    "The current branch only contains the skill; historical gallery and package paths are pinned.",
+    "Byte-identical package images are indexed as alternate sources of one local image."
+  ]
+}

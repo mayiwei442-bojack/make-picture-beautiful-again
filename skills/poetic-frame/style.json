@@ -1,0 +1,17 @@
+{
+  "id": "poetic-frame",
+  "name": "Poetic Frame · 诗意留影",
+  "version": "0.1.0",
+  "panels": [
+    "source",
+    "abstraction"
+  ],
+  "layout": "native-double",
+  "size": null,
+  "height_bounds": [
+    0.85,
+    1.25
+  ],
+  "default_height_ratio": 1.0,
+  "research": "observed"
+}

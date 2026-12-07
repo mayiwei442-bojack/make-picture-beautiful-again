@@ -1,0 +1,17 @@
+{
+  "id": "spatial-echo",
+  "name": "Spatial Echo · 空间回响",
+  "version": "0.1.0",
+  "panels": [
+    "source",
+    "structure"
+  ],
+  "layout": "native-double",
+  "size": null,
+  "height_bounds": [
+    1.1,
+    1.5
+  ],
+  "default_height_ratio": 1.25,
+  "research": "observed"
+}

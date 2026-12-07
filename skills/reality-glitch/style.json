@@ -1,0 +1,16 @@
+{
+  "id": "reality-glitch",
+  "name": "Reality Glitch · 现实错位",
+  "version": "0.2.4",
+  "panels": [
+    "collage"
+  ],
+  "layout": "fixed-stack",
+  "size": [
+    1536,
+    2048
+  ],
+  "height_bounds": null,
+  "research": "observed",
+  "preserve_source_colors": true
+}

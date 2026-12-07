@@ -1,0 +1,18 @@
+{
+  "id": "visual-odyssey",
+  "name": "Visual Odyssey · 视觉漫游",
+  "version": "0.1.0",
+  "panels": [
+    "source",
+    "emotion",
+    "structure",
+    "rebirth"
+  ],
+  "layout": "fixed-stack",
+  "size": [
+    1600,
+    800
+  ],
+  "height_bounds": null,
+  "research": "observed"
+}

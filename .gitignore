@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MPBA local sources, job records, private logs and secrets
+/work/
+/private/
+/logs/
+.env.*
+!.env.example
+
+# Original reference art and user-supplied visual studies
+/skills/*/assets/references/originals/
+/skills/reality-glitch/assets/references/user-supplied/
