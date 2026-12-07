@@ -1,0 +1,3 @@
+Use case: style-transfer. Generate only the second artwork panel after the photo in a four-panel sequence, one full-bleed 2:1 image. Distill the CONTENT SOURCE to its essential geometries, spatial relationships, axes, light divisions, and repetitions. Translate the planned shared anchors into deliberate abstract planes, lines or silhouettes.
+
+Reduce fine detail while keeping the distinguishing mark of every protected subject, the true count and the position relationships. Use a consistent coordinate framework and source colors. Prefer clear negative space and asymmetric balance where supported by the source. Keep this image visually independent from the soft material treatment of the emotion panel. No diagram labels, text, border, watermark, logo or additional panels.

@@ -1,0 +1,134 @@
+{
+  "skill_id": "reality-glitch",
+  "version": "1.0.0",
+  "repository": "https://github.com/mayiwei442-bojack/surreal-pop-collage",
+  "commit": "5bcf6f52592b3c83a384e5314556d2eac804dcc0",
+  "license_notice": "https://github.com/mayiwei442-bojack/surreal-pop-collage/blob/5bcf6f52592b3c83a384e5314556d2eac804dcc0/LICENSE",
+  "library_scope": "local-visual-reference",
+  "assets": [
+    {
+      "asset_id": "farm-finished",
+      "local_path": "assets/references/user-supplied/farm/farm-style.png",
+      "sha256": "83b568a68e2448255d7c89669b42a8b1d2a4ee04f0d4d350f886dc9fe294a2f9",
+      "size": [
+        1279,
+        1705
+      ],
+      "role": "style_reference",
+      "kind": "finished",
+      "tags": [
+        "pop-collage",
+        "farm"
+      ],
+      "visual_grammar": "Flat source-derived color beside an enlarged ear of corn, small kernels trailing in an arc",
+      "source": {
+        "type": "user-supplied",
+        "path": "farm-style.png"
+      }
+    },
+    {
+      "asset_id": "farm-source",
+      "local_path": "assets/references/user-supplied/farm/farm-original.jpg",
+      "sha256": "d5d3a763a012045f12e35f493bba8b088eb12e0297af2315263ca3385b4b27af",
+      "size": [
+        1279,
+        1706
+      ],
+      "role": "comparison_source",
+      "kind": "source",
+      "tags": [
+        "pop-collage",
+        "farm"
+      ],
+      "visual_grammar": "Flat source-derived color beside an enlarged ear of corn, small kernels trailing in an arc",
+      "source": {
+        "type": "user-supplied",
+        "path": "farm-original.jpg"
+      }
+    },
+    {
+      "asset_id": "piano-finished",
+      "local_path": "assets/references/user-supplied/piano/piano-old.png",
+      "sha256": "e9bf5661660619924e3933d99a582df9b9df478f86b14f7488a98890dff86006",
+      "size": [
+        1086,
+        1448
+      ],
+      "role": "negative_reference",
+      "kind": "finished",
+      "tags": [
+        "pop-collage",
+        "piano"
+      ],
+      "visual_grammar": "Original skin, flowers and bridge colors are comparison evidence; the old artwork desaturates them",
+      "source": {
+        "type": "user-supplied",
+        "path": "piano-old.png"
+      }
+    },
+    {
+      "asset_id": "piano-source",
+      "local_path": "assets/references/user-supplied/piano/piano-original.jpg",
+      "sha256": "b48c83fd3350719569f6ae796b4d61ed4b7eba82f3291550d945b51be6f85f1d",
+      "size": [
+        2837,
+        1280
+      ],
+      "role": "comparison_source",
+      "kind": "source",
+      "tags": [
+        "pop-collage",
+        "piano"
+      ],
+      "visual_grammar": "Original skin, flowers and bridge colors are comparison evidence; the old artwork desaturates them",
+      "source": {
+        "type": "user-supplied",
+        "path": "piano-original.jpg"
+      }
+    },
+    {
+      "asset_id": "harbour-finished",
+      "local_path": "assets/references/user-supplied/harbour/harbour-old.png",
+      "sha256": "b1713d88071de273b7878c9724d50ff274114d5f3fdf37ae535cbb5f1f6d217a",
+      "size": [
+        1086,
+        1448
+      ],
+      "role": "negative_reference",
+      "kind": "finished",
+      "tags": [
+        "pop-collage",
+        "harbour"
+      ],
+      "visual_grammar": "Original skin, cranes and railing colors are comparison evidence; the old artwork desaturates the subject",
+      "source": {
+        "type": "user-supplied",
+        "path": "harbour-old.png"
+      }
+    },
+    {
+      "asset_id": "harbour-source",
+      "local_path": "assets/references/user-supplied/harbour/harbour-original.png",
+      "sha256": "5e15110f56780151962693a99a9bc6784d359d3be64b4786564265f8481cec0c",
+      "size": [
+        2837,
+        1280
+      ],
+      "role": "comparison_source",
+      "kind": "source",
+      "tags": [
+        "pop-collage",
+        "harbour"
+      ],
+      "visual_grammar": "Original skin, cranes and railing colors are comparison evidence; the old artwork desaturates the subject",
+      "source": {
+        "type": "user-supplied",
+        "path": "harbour-original.png"
+      }
+    }
+  ],
+  "notes": [
+    "The original repository has no example image blobs. examples/README.md names unshipped examples.",
+    "The visual examples below were supplied by the user and have no repository attribution."
+  ]
+}

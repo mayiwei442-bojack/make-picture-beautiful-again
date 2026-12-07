@@ -1,0 +1,243 @@
+{
+  "skill_id": "poetic-frame",
+  "version": "1.0.0",
+  "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+  "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+  "license_notice": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/LICENSE.md",
+  "library_scope": "local-visual-reference",
+  "assets": [
+    {
+      "asset_id": "case-1",
+      "local_path": "assets/references/originals/assets/examples/case-1.jpg",
+      "sha256": "fe5b0a747d5588ca7d61782f548cd69e34c5800c566da66ec6c24429250f681a",
+      "size": [
+        852,
+        1280
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "horizon",
+        "line-rhythm"
+      ],
+      "visual_grammar": "horizon light compressed to a horizontal band",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-1.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-1.jpg"
+      }
+    },
+    {
+      "asset_id": "case-10",
+      "local_path": "assets/references/originals/assets/examples/case-10.jpg",
+      "sha256": "010bb4f15a2b80e5483a21d3a403574bcab282fc82d143ec9673f94edb964f32",
+      "size": [
+        1138,
+        1280
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "flowers",
+        "silhouette"
+      ],
+      "visual_grammar": "pink flowers retain a compact silhouette",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-10.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-10.jpg"
+      }
+    },
+    {
+      "asset_id": "case-11",
+      "local_path": "assets/references/originals/assets/examples/case-11.jpg",
+      "sha256": "6b067d5b9aec44cac0f9172cfe7ae58258c63e2149551456b4c053d4b16eb23f",
+      "size": [
+        933,
+        1280
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "architecture",
+        "layers"
+      ],
+      "visual_grammar": "layered roof, plinth and human baseline",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-11.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-11.jpg"
+      }
+    },
+    {
+      "asset_id": "case-2",
+      "local_path": "assets/references/originals/assets/examples/case-2.jpg",
+      "sha256": "6066e5a6a1e5dc2fc21481ea7800ea56301a08c9d08a4c19a92bc152fb0623f3",
+      "size": [
+        1086,
+        2300
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "architecture",
+        "waterfront"
+      ],
+      "visual_grammar": "warm and cool geometric city silhouettes",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-2.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-2.jpg"
+      }
+    },
+    {
+      "asset_id": "case-3",
+      "local_path": "assets/references/originals/assets/examples/case-3.jpg",
+      "sha256": "2a9826946e8011d435196d974480b205f63390760dc27d18bd681f0663e5eec7",
+      "size": [
+        960,
+        1280
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "balloons",
+        "group"
+      ],
+      "visual_grammar": "balloon group and figures retained through circular and linear marks",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-3.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-3.jpg"
+      }
+    },
+    {
+      "asset_id": "case-4",
+      "local_path": "assets/references/originals/assets/examples/case-4.jpg",
+      "sha256": "8b4e32f712532a2d6f2c8eb063d72bf0b74428aa778d6e77e42ebe37f63aac21",
+      "size": [
+        1086,
+        2500
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "architecture",
+        "vertical"
+      ],
+      "visual_grammar": "white tower body and layered dark tiers",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-4.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-4.jpg"
+      }
+    },
+    {
+      "asset_id": "case-6",
+      "local_path": "assets/references/originals/assets/examples/case-6.jpg",
+      "sha256": "24e7155ce8d1d4b15112e5065d4e25ebd920a3432ce1afdb56b71078985c5792",
+      "size": [
+        646,
+        1280
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "architecture",
+        "negative-space"
+      ],
+      "visual_grammar": "opposed roof arcs around an interval of open sky",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-6.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-6.jpg"
+      }
+    },
+    {
+      "asset_id": "case-7",
+      "local_path": "assets/references/originals/assets/examples/case-7.jpg",
+      "sha256": "49e724229bcb55160771452eb32415f5cb1fbbbf8a37a1e5504d70a02b9e4760",
+      "size": [
+        1086,
+        1900
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "architecture",
+        "geometry"
+      ],
+      "visual_grammar": "wall corners, diamond windows and tree reduced to signs",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-7.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-7.jpg"
+      }
+    },
+    {
+      "asset_id": "case-8",
+      "local_path": "assets/references/originals/assets/examples/case-8.jpg",
+      "sha256": "e6e19f1ea2c782a7f2fea3218a03a98158de39bfffcbcc838d0cf06d088ad23b",
+      "size": [
+        785,
+        2000
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "street",
+        "perspective"
+      ],
+      "visual_grammar": "street canyon converging on a vertical landmark",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-8.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-8.jpg"
+      }
+    },
+    {
+      "asset_id": "case-9",
+      "local_path": "assets/references/originals/assets/examples/case-9.jpg",
+      "sha256": "6e3eb3b1f306ffb0ff272f30962e4f98cd144ce1c12dbae552470ec886185370",
+      "size": [
+        845,
+        1280
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "diptych",
+        "architecture",
+        "reflection"
+      ],
+      "visual_grammar": "architectural lines reflected below the main structure",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/photo-abstract-editorial",
+        "commit": "49e55073d6d0330274d31f75d27f5dd6eb35fd6d",
+        "path": "assets/examples/case-9.jpg",
+        "url": "https://github.com/mayiwei442-bojack/photo-abstract-editorial/blob/49e55073d6d0330274d31f75d27f5dd6eb35fd6d/assets/examples/case-9.jpg"
+      }
+    }
+  ],
+  "notes": [
+    "Donation QR images in pay/ are unrelated to visual examples."
+  ]
+}

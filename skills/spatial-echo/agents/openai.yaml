@@ -1,0 +1,6 @@
+interface:
+  display_name: "Spatial Echo · 空间回响"
+  short_description: "保留原照，用疏朗线条和有依据的细节呈现主体、距离及前后层次。"
+  default_prompt: "用 $spatial-echo 画出这张照片里的空间关系。"
+policy:
+  allow_implicit_invocation: false

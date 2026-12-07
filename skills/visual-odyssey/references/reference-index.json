@@ -1,0 +1,277 @@
+{
+  "skill_id": "visual-odyssey",
+  "version": "1.0.0",
+  "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+  "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+  "license_notice": null,
+  "library_scope": "local-visual-reference",
+  "assets": [
+    {
+      "asset_id": "01-002-four-approaches",
+      "local_path": "assets/references/originals/01-002-four-approaches.jpg",
+      "sha256": "ba768950fc232aa7c217c32d2851f3fbe398493204d6416dd22a277c838b9925",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "water-bird"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "01-002-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/01-002-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "02-three-windows-four-approaches",
+      "local_path": "assets/references/originals/02-three-windows-four-approaches.jpg",
+      "sha256": "788b4e5692d61f9220815bc6763900649fb19328bc8f2ece00929a58dc8c172b",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "three-windows"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "02-three-windows-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/02-three-windows-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "03-guardian-four-approaches",
+      "local_path": "assets/references/originals/03-guardian-four-approaches.jpg",
+      "sha256": "dd7721237d54d913a11ec10d2c51328c11859687e8ac3476139ed0615f1d4f8c",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "guardian"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "03-guardian-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/03-guardian-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "04-old-arch-four-approaches",
+      "local_path": "assets/references/originals/04-old-arch-four-approaches.jpg",
+      "sha256": "248106ee3ab7b15ad9069668a6dd58778a6f3bd64634809ac109f5e16ee5293a",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "old-arch"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "04-old-arch-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/04-old-arch-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "05-lotus-after-dusk-four-approaches",
+      "local_path": "assets/references/originals/05-lotus-after-dusk-four-approaches.jpg",
+      "sha256": "92785e1344882d143f8369d11fbbfc2722375fc6d462b2b22335eed9fd7f7460",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "lotus-after-dusk"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "05-lotus-after-dusk-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/05-lotus-after-dusk-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "06-wing-at-noon-four-approaches",
+      "local_path": "assets/references/originals/06-wing-at-noon-four-approaches.jpg",
+      "sha256": "701e5ce520a344262b7c8134a8da36a38aaae1c3c6e400f68419f599c942a6b1",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "wing-at-noon"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "06-wing-at-noon-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/06-wing-at-noon-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "07-vessels-four-approaches",
+      "local_path": "assets/references/originals/07-vessels-four-approaches.jpg",
+      "sha256": "a9ba185b3e34bca27d6d33b644edde90a9bf037ce5b8b9158df812e4e8f2c04f",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "vessels"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "07-vessels-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/07-vessels-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "08-gentle-approach-four-approaches",
+      "local_path": "assets/references/originals/08-gentle-approach-four-approaches.jpg",
+      "sha256": "cffded2bc28413e91ecb6dbf03d7405badebf33e276d1bca91c6061c26c11dee",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "gentle-approach"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "08-gentle-approach-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/08-gentle-approach-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "09-sudden-water-four-approaches",
+      "local_path": "assets/references/originals/09-sudden-water-four-approaches.jpg",
+      "sha256": "c02af40cbf7fcecb6839f2be02e3f5cccc6b2f883df5f0bd10e13bbf455bb566",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "sudden-water"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "09-sudden-water-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/09-sudden-water-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "10-small-world-four-approaches",
+      "local_path": "assets/references/originals/10-small-world-four-approaches.jpg",
+      "sha256": "876b2dc541d344880092dbf7dd9c0c5a9536c2c836acfa00079487f1a537dd68",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "small-world"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "10-small-world-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/10-small-world-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "11-family-current-four-approaches",
+      "local_path": "assets/references/originals/11-family-current-four-approaches.jpg",
+      "sha256": "f7e297b489b9e6da0ae18a4a51175c7a0a6b6245703841786723f67504662565",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "family-current"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "11-family-current-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/11-family-current-four-approaches.jpg"
+      }
+    },
+    {
+      "asset_id": "12-inverted-grove-four-approaches",
+      "local_path": "assets/references/originals/12-inverted-grove-four-approaches.jpg",
+      "sha256": "e963aee7ae38b3ef57e3103ed73e0b1644ccafde3af24ea1aa70885c0357a625",
+      "size": [
+        1600,
+        3200
+      ],
+      "role": "style_reference",
+      "kind": "finished-example",
+      "tags": [
+        "four-panel",
+        "inverted-grove"
+      ],
+      "visual_grammar": "Source, sensation, structure and rebirth across four bands.",
+      "source": {
+        "repository": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet",
+        "commit": "70a9e3decfac23cad4cfbce3143703ed7627e48c",
+        "path": "12-inverted-grove-four-approaches.jpg",
+        "url": "https://github.com/mayiwei442-bojack/Starryear-Abstract-Quartet/blob/70a9e3decfac23cad4cfbce3143703ed7627e48c/12-inverted-grove-four-approaches.jpg"
+      }
+    }
+  ],
+  "notes": [
+    "The historical skill ZIP contains no raster artwork."
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Poetic Frame · 诗意留影"
+  short_description: "保留原照像素，用少量有来历的形状和色彩提炼成一幅诗意双联画。"
+  default_prompt: "用 $poetic-frame 把这张照片做成诗意留影双联画。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Visual Odyssey · 视觉漫游"
+  short_description: "把原照、感受、几何结构和以原场景为依据的新构图编排成四联画。"
+  default_prompt: "用 $visual-odyssey 把这张照片做成视觉漫游四联画。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Memory Spectrum · 记忆光谱"
+  short_description: "用感官印象、真实照片和仍能认出主体的记忆余痕组成三联画。"
+  default_prompt: "用 $memory-spectrum 把这张照片做成记忆光谱三联画。"
+policy:
+  allow_implicit_invocation: false

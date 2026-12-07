@@ -1,0 +1,5 @@
+Use case: style-transfer. Generate only the bottom afterimage panel of a photographic triptych, a borderless 16:9 artwork. Read the relationships in CONTENT SOURCE through memory traces and retained shapes. Keep a few source anchors immediately recognizable: for each protected subject, preserve a distinct contour, structure, color or spatial cue that unmistakably points to that original subject.
+
+Show residual time and distance using deliberate paths, interrupted ink lines, layered tones, drier edges or thin shifts in opacity where those choices follow visible evidence. Keep important objects readable at thumbnail size and keep meaningful foreground/background relations, quantities and placement. Concentrate the strongest stylization in transitions and textures. Avoid reducing key objects to untraceable color haze, inventing duplicate silhouettes or implying events before or after the photographed moment. Use the shared palette with a visibly different treatment from the top sensory panel.
+
+Return one full-bleed artwork. No photographic insert, panel divisions, text, an added frame, watermark or logo.
